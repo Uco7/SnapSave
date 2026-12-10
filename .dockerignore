@@ -1,0 +1,6 @@
+**/node_modules
+client/dist
+server/bin
+.git
+.env
+*.zip
